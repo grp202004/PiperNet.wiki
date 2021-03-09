@@ -1,1 +1,1 @@
-This page is moved to https://grp202004.github.io/PiperNet-Docs/userguide.html
+This page is moved to https://grp202004.github.io/PiperNet-Docs/inputs.html
